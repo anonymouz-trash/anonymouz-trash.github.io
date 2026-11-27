@@ -60,4 +60,4 @@ adb shell cmd package install-existing com.netflix.mediaclient
 
 This is a powerful tool written by [0x192](https://github.com/0x192) to do the tasks described above automatically! You'll find it on [GitHub](https://github.com/0x192/universal-android-debloater).
 
-![github-uad](https://github.com/0x192/universal-android-debloater/blob/main/resources/screenshots/v0.5.0.png?raw=true)
+![github-uad](https://raw.githubusercontent.com/0x192/universal-android-debloater/refs/heads/main/resources/screenshots/v0.5.0.png)
